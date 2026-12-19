@@ -1,4 +1,4 @@
-# Day 01 – Introduction to Spring Security
+# Introduction to Spring Security
 
 ## 1. What is Spring Security?
 
