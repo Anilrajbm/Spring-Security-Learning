@@ -1,4 +1,4 @@
-# Day 03 – Spring Security Configuration
+Spring Security Configuration
 
 ## 1. Introduction
 
